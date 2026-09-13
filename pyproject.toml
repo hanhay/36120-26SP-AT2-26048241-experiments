@@ -31,6 +31,7 @@ dependencies = [
     "scikit-learn",
     "tqdm",
     "typer",
+    "statsmodels",
 ]
 requires-python = "~=3.10.0"
 
@@ -47,3 +48,10 @@ extend-select = ["I"]  # Add import sorting
 known-first-party = ["36120-26SP-AT2-26048241-experiments"]
 force-sort-within-sections = true
 
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+]

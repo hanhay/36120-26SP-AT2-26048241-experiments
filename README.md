@@ -49,13 +49,10 @@ Repository for AMLA Assignment 2 experiments.
     │
     ├── features.py             <- Code to create features for modeling
     │
-    ├── modeling                
+    ├── modeling            
     │   ├── __init__.py 
-    │   ├── predict.py          <- Code to run model inference with trained models          
+    │   ├── predict.py          <- Code to run model inference with trained models      
     │   └── train.py            <- Code to train models
     │
     └── plots.py                <- Code to create visualizations
 ```
-
---------
-
